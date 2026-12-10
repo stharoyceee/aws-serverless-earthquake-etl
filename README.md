@@ -32,6 +32,7 @@ An event-driven, serverless ETL pipeline built on AWS that incrementally ingests
 │       └── lambda_function.py
 ├── .gitignore
 └── README.md
+```
 
 Configuration (Lambda Environment Variables)
 
