@@ -34,15 +34,15 @@ An event-driven, serverless ETL pipeline built on AWS that incrementally ingests
 └── README.md
 ```
 
-Configuration (Lambda Environment Variables)
+## Configuration (Lambda Environment Variables)
 
-DownloadData
-MONGO_DB_URL: MongoDB Atlas connection string
-BUCKET_NAME: Target Amazon S3 bucket name
-DATABASE_NAME: MongoDB database name
-COLLECTION_NAME: MongoDB watermark collection name
+1. DownloadData
+   - MONGO_DB_URL: MongoDB Atlas connection string
+   - BUCKET_NAME: Target Amazon S3 bucket name
+   - DATABASE_NAME: MongoDB database name
+   - COLLECTION_NAME: MongoDB watermark collection name
 
-ProcessS3ToDynamoDB
-BUCKET_NAME: Source/archive Amazon S3 bucket name
-TABLE_NAME: Target DynamoDB table name (FC_data)
+2. ProcessS3ToDynamoDB
+   - BUCKET_NAME: Source/archive Amazon S3 bucket name
+   - TABLE_NAME: Target DynamoDB table name (FC_data)
 
